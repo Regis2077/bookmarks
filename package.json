@@ -1,0 +1,12 @@
+{
+  "name": "bookmarks-generator",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "note": "node add.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
